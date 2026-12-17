@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Living Map has grown into [Anur](https://heyanur.ai).** We took what we learned here and worked hard on how you plan and get work done on a map: every box carries its context, your team's decisions stick, and your own agent does the work box by box. [Try Anur →](https://heyanur.ai)
+
 <p align="center"><img src="docs/logo.svg" alt="Living Map" width="260"></p>
 
 <p align="center"><b>The map your engineers decide on and your AI agents build from.</b><br>
@@ -5,9 +8,6 @@ Claude Code plans a feature on your real system before any code. The team confir
 
 <p align="center"><a href="https://heyanur.ai/living-map"><img src="docs/team-map.png" alt="Claude's plan drawn on the system; the renewal job dashed because Claude assumed it can go; a card asking you to keep the job or let it go" width="900"></a><br>
 <a href="https://heyanur.ai/living-map">Try it: Claude plans, you decide.</a></p>
-
-> [!NOTE]
-> **Living Map has grown into [Anur](https://heyanur.ai).** We took what we learned here and worked hard on how you plan and get work done on a map: every box carries its context, your team's decisions stick, and your own agent does the work box by box. [Try Anur →](https://heyanur.ai)
 
 ## Use it
 
