@@ -6,6 +6,8 @@ Claude Code plans a feature on your real system before any code. The team confir
 <p align="center"><a href="https://heyanur.ai/living-map"><img src="docs/team-map.png" alt="Claude's plan drawn on the system; the renewal job dashed because Claude assumed it can go; a card asking you to keep the job or let it go" width="900"></a><br>
 <a href="https://heyanur.ai/living-map">Try it: Claude plans, you decide.</a></p>
 
+> **Want this for your plans, not just your code?** [Anur](https://heyanur.ai) is the mind map with context: every box knows what it links to and what your team already decided, so the agent you already use starts each task knowing what matters, then gets it done. [Try Anur →](https://heyanur.ai)
+
 ## Use it
 
 You need [Node.js](https://nodejs.org) 22 or later and [Claude Code](https://claude.com/claude-code) or [Pi](https://pi.dev) signed in.
